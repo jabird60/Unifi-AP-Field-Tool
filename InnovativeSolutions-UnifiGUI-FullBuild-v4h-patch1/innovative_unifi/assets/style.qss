@@ -1,0 +1,10 @@
+QWidget { background-color: #1e1f22; color: #e6e6e6; }
+QLineEdit, QComboBox, QTextEdit, QTableWidget, QSpinBox, QListWidget {
+    background-color: #2b2d31; color: #e6e6e6; border: 1px solid #3a3d41; border-radius: 6px; padding: 4px;
+}
+QPushButton { background: #2d5b9a; border: none; color: white; padding: 6px 10px; border-radius: 8px; }
+QPushButton:hover { background: #3672c3; }
+QPushButton:disabled { background: #3a3d41; color: #9aa0a6; }
+QProgressBar { border: 1px solid #3a3d41; border-radius: 6px; text-align: center; }
+QProgressBar::chunk { background-color: #4aa366; }
+QHeaderView::section { background: #2b2d31; color: #e6e6e6; border: 1px solid #3a3d41; }
